@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>墨言番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Left panel -->
+    <aside class="panel" id="panel">
+      <div class="panel-section">
+        <div class="panel-header">
+          <h3>任务列表</h3>
+          <button class="btn-icon" id="btn-add-task" title="添加任务">+</button>
+        </div>
+        <div class="add-task-form hidden" id="add-task-form">
+          <input type="text" id="input-task-name" placeholder="输入任务名称..." maxlength="100">
+          <div class="add-task-actions">
+            <button class="btn-sm btn-primary" id="btn-confirm-add">添加</button>
+            <button class="btn-sm btn-ghost" id="btn-cancel-add">取消</button>
+          </div>
+        </div>
+        <ul class="task-list" id="task-list"></ul>
+        <p class="empty-hint" id="empty-hint">暂无任务，点击 + 添加</p>
+      </div>
+
+      <div class="panel-section stats-section">
+        <h3>今日统计</h3>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-value" id="stat-count">0</span>
+            <span class="stat-label">番茄数</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="stat-minutes">0</span>
+            <span class="stat-label">专注分钟</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main area -->
+    <main class="main">
+      <div class="timer-section">
+        <div class="phase-label" id="phase-label">准备开始</div>
+        <div class="timer-display" id="timer-display">25:00</div>
+        <div class="current-task" id="current-task-display">未选择任务</div>
+
+        <div class="controls">
+          <button class="btn btn-primary" id="btn-start">开始</button>
+          <button class="btn btn-ghost" id="btn-pause" disabled>暂停</button>
+          <button class="btn btn-ghost" id="btn-skip" disabled>跳过</button>
+          <button class="btn btn-ghost" id="btn-reset">重置</button>
+        </div>
+
+        <div class="progress-dots" id="progress-dots"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
