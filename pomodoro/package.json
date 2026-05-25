@@ -8,10 +8,11 @@
     "build": "electron-builder --win portable"
   },
   "devDependencies": {
+    "@electron/rebuild": "^4.0.4",
     "electron": "^33.0.0",
     "electron-builder": "^25.0.0"
   },
   "dependencies": {
-    "better-sqlite3": "^11.0.0"
+    "sql.js": "^1.14.1"
   }
 }

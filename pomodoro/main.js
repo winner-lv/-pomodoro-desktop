@@ -110,8 +110,8 @@ function setupIPC() {
 }
 
 // ── App lifecycle ─────────────────────────────────────────────────
-app.whenReady().then(() => {
-  db.init();
+app.whenReady().then(async () => {
+  await db.init();
   createWindow();
   createTray();
   setupIPC();
